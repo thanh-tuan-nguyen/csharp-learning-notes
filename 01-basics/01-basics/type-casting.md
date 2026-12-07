@@ -1,6 +1,6 @@
 
 # Typumwandlung und Casting in C#
-
+ 
 Bei einer Typumwandlung wird ein Wert von einem
 Datentyp in einen anderen Datentyp umgewandelt.
 
